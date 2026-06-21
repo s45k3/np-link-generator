@@ -1,0 +1,31 @@
+{
+  "name": "np-link-generator",
+  "version": "1.0.0",
+  "description": "Бесплатный генератор кликабельных ссылок для сайта: WhatsApp с текстом, Telegram в двух форматах (t.me и tg://resolve в обход блокировки), мессенджер MAX, mailto и tel. Без ошибок в синтаксисе.",
+  "keywords": [
+    "nepolyakov",
+    "marketing",
+    "seo",
+    "tools",
+    "link",
+    "generator",
+    "whatsapp",
+    "telegram",
+    "max",
+    "email"
+  ],
+  "homepage": "https://nepolyakov.ru/tools/link-generator",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/s45k3/np-link-generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/s45k3/np-link-generator/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Nikolai Polyakov",
+    "url": "https://nepolyakov.ru"
+  },
+  "private": false
+}
